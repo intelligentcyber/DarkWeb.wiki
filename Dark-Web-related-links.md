@@ -8,12 +8,27 @@ I do not recommend visiting these sites unless you have taken the necessary secu
 
 Now, let's dive in.
 
-######################################################
 
+_______________________________________________________________________
 # SURFACE WEB LINKS
 ###  Telegram channel search
 https://tgstat.com/
 
+### Infostealers on Telegram Channels (Links Index)
+https://github.com/fastfire/deepdarkCTI/blob/main/telegram_infostealer.md
+
+### Telegram Anonymity Related
+Alternative Way to Get an SMS/SIM card (for Anonymous Telegram access)
+https://sms-activate.guru/en
+
+### Search Engines for Cybersecurity Professionals
+https://medium.com/@cyberhansu/hacker-search-engine-50a3b91dff65
+
+### OSINT, Forensics and Privacy-focused Virtual Machines
+https://medium.com/@cyberhansu/osint-virtual-machines-and-distributions-for-practice-65dbd19928fc
++ https://www.whonix.org/
+
+_______________________________________________________________________
 # Dark Web - Search engines
 ### Ahmia
 https://ahmia.fi/
@@ -28,6 +43,7 @@ https://bit.ly/3Wlj6DV
 http://xmh57jrknzkhv6y3ls3ubitzfqnkrwxhopf5aygthi7d6rplyvk3noyd.onion/
 
 
+_______________________________________________________________________
 # Dark Web - Others
 ### Breach Forums
 https://breachforums.st/
