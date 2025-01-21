@@ -8,3 +8,96 @@ Visit these links at your own risk.
 
 Now, let's dive in.
 
+SURFACE WEB LINKS
+##############################################################
+Telegram channel search
+https://tgstat.com/
+
+Dark Web - Search engines
+##############################################################
+https://ahmia.fi/
+
+Dark Hunt Search Engine
+http://darkhuntxyxutk3cda4eogyvbcdcmsijv4i2dwtkfoeb6ggwzz7ke3qd.onion/
+https://bit.ly/3Wlj6DV
+
+Torch Search Engine
+http://xmh57jrknzkhv6y3ls3ubitzfqnkrwxhopf5aygthi7d6rplyvk3noyd.onion/
+
+Dark Web - Others
+##############################################################
+Breach Forums
+https://breachforums.st/
+http://breached26tezcofqla4adzyn22notfqwcac7gpbrleg4usehljwkgqd.onion/
+
+Cl0p Leaks
+http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf4ad.onion/
+
+R Hysida
+http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/
+http://rhysidafc6lm7qa2mkiukbezh7zuth3i4wof4mh2audkymscjm6yegad.onion/
+
+Akira
+http://akiral2iz6a7qgd3ayp3l6yub7xx2uep76idk3u2kollpj5z3z636bad.onion/
+
+Altenens
+https://altenens.is/
+
+Leakbase
+https://leakbase.io/
+
+XSS Forums (Russian)
+xss.is
+
+Omega Lock
+http://omegalock5zxwbhswbisc42o2q2i54vdulyvtqqbudqousisjgc7j7yd.onion/
+
+Rent a Hacker
+http://hackerfuiogkjafl7ome7etnizvduzvlviyo7tupnjo5uvr2by25m3yd.onion/
+
+PGP Shop
+http://pgpshopyoohxel4jen5trjfnenou7sodhabd37v2a46hmjhfdxwntjad.onion/pgp/
+
+Cash Cow Marketplace
+http://hssza6r6fbui4x452ayv3dkeynvjlkzllezxf3aizxppmcfmz2mg7uad.onion/market/
+
+The Hidden Wiki
+http://zqktlwiuavvvqqt4ybvgvi7tyo4hjl5xgfuvpdf6otjiycgwqbym2qad.onion/wiki/index.php/Main_Page
+https://bit.ly/3E1u9Mg
+
+Secrets Box
+http://5odv4qjwkhpv3obbtqlgjsk3xfcr6llfvu6dfn6u4e5umhjd3flikgid.onion/
+
+Email database - LinkedIn passwords
+http://5odv4qjwkhpv3obbtqlgjsk3xfcr6llfvu6dfn6u4e5umhjd3flikgid.onion/
+
+Links Index 1 - CL0P, Haystack, etc...
+http://5yaraas5cva6veaa7vxak73rtm7cnnq4afvtwpf6oz32hjps6ageveyd.onion/media/text/omen.html
+
+Links Index 2 - Torch, etc...
+http://22tojepqmpah32fkeuurutki7o5bmb45uhmgzdg4l2tk34fkdafgt7id.onion/
+
+Other #1
+http://startpagel6srwcjlue4zgq3zevrujfaow726kjytqbbjyrswwmjzcqd.onion/
+
+http://startpagel6srwcjlue4zgq3zevrujfaow726kjytqbbjyrswwmjzcqd.onion/
+
+PGP Shop
+http://pgpshopyoohxel4jen5trjfnenou7sodhabd37v2a46hmjhfdxwntjad.onion/pgp/
+
+Cash Cow Marketplace
+http://hssza6r6fbui4x452ayv3dkeynvjlkzllezxf3aizxppmcfmz2mg7uad.onion/market/
+
+The Hidden Wiki
+http://zqktlwiuavvvqqt4ybvgvi7tyo4hjl5xgfuvpdf6otjiycgwqbym2qad.onion/wiki/index.php/Main_Page
+https://bit.ly/3E1u9Mg
+
+RG Leaks
+http://rgleaktxuey67yrgspmhvtnrqtgogur35lwdrup4d3igtbm3pupc4lyd.onion/
+bit.ly/3CcadWo
+
+The New York Times
+http://nytimesn7cgmftshazwhfgzm37qxb44r64ytbb2dj3x62d2lljsciiyd.onion/
+
+SecureDrop
+http://sdolvtfhatvsysc6l34d65ymdwxcujausv7k5jk4cy5ttzhjoi6fzvyd.onion/
