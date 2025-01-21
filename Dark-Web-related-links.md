@@ -2,11 +2,13 @@ Welcome to the DarkWeb wiki!
 
 This page lists the dark web-related links I have used in my research into stealer logs and other ransomware-related information.
 
-I do not recommend visiting these sites unless you have taken the necessary security and anonymity precautions.
+This is for research purposes only, to arm the defenders with the necessary information on what is available on the publicly-accessible dark-web, so they can make an informed decision.
 
-Visit these links at your own risk.
+I do not recommend visiting these sites unless you have taken the necessary security and anonymity precautions. Visit these links at your own risk.
 
 Now, let's dive in.
+
+######################################################
 
 # SURFACE WEB LINKS
 ###  Telegram channel search
