@@ -130,48 +130,48 @@ _______________________________________________________________________
 
 
 _______________________________________________________________________
-#OTHER SOURCES MENTIONED IN MY PRESENTATIONS
-###Verizon 2024 Data Breach Investigation Report
-+https://www.verizon.com/business/resources/reports/2024-dbir-data-breach-investigations-report.pdf
+# OTHER SOURCES MENTIONED IN MY PRESENTATIONS
+### Verizon 2024 Data Breach Investigation Report
++ https://www.verizon.com/business/resources/reports/2024-dbir-data-breach-investigations-report.pdf
 
-###Gartner: How to Prepare for Ransomware Attacks
-+https://www.gartner.com/doc/reprints?id=1-2IJZ050J&ct=240816&st=sb
+### Gartner: How to Prepare for Ransomware Attacks
++ https://www.gartner.com/doc/reprints?id=1-2IJZ050J&ct=240816&st=sb
 
-###Information Is Beautiful: World’s Biggest Data Breaches & Hacks
-+https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/
+### Information Is Beautiful: World’s Biggest Data Breaches & Hacks
++ https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/
 
-###SnowFlake Case Study
-+www.hackersimulations.com
+### SnowFlake Case Study
++ www.hackersimulations.com
 
 ### Links to Come Soon
 + Gothamfx
 + CIA
 + SecureDrop
 
-###Washington Post- SecureDrop
+### Washington Post- SecureDrop
 + https://www.washingtonpost.com/securedrop/
 
-###Taken down dark web service:
-+rgleaktxuey67yrgspmhvtnrqtgogur35lwdrup4d3igtbm3pupc4lyd.onion
+### Taken down dark web service:
++ rgleaktxuey67yrgspmhvtnrqtgogur35lwdrup4d3igtbm3pupc4lyd.onion
 
-###DLS Explanation
-+https://www.paloaltonetworks.com/cyberpedia/what-is-a-dark-web-leak-site
+### DLS Explanation
++ https://www.paloaltonetworks.com/cyberpedia/what-is-a-dark-web-leak-site
 
-###Oceans + Titanic
-+https://www.zmescience.com/science/physics/mariana-trench-james-cameron-13122012/
-+https://link.springer.com/article/10.1134/S0965544122020244
+### Oceans + Titanic
++ https://www.zmescience.com/science/physics/mariana-trench-james-cameron-13122012/
++ https://link.springer.com/article/10.1134/S0965544122020244
 
-###How Infostealers have evolved
-+https://cybelangel.com/how-have-infostealers-evolved-in-2024/
+### How Infostealers have evolved
++ https://cybelangel.com/how-have-infostealers-evolved-in-2024/
 
-###LummaC2 Infostealer's Evasion Techniques
-+https://www.scworld.com/news/lummac2-4-0-infostealer-uses-trigonometry-to-avoid-sandboxes-and-execute-privacy-breaches-and-data-leaks
+### LummaC2 Infostealer's Evasion Techniques
++ https://www.scworld.com/news/lummac2-4-0-infostealer-uses-trigonometry-to-avoid-sandboxes-and-execute-privacy-breaches-and-data-leaks
 
-###XDR Example
-+https://docs-cortex.paloaltonetworks.com/r/Cortex-XDR/Cortex-XDR-Documentation/Coverage-of-MITRE-Attack-tactics
+### XDR Example
++ https://docs-cortex.paloaltonetworks.com/r/Cortex-XDR/Cortex-XDR-Documentation/Coverage-of-MITRE-Attack-tactics
 
-###ITDR Example
-+https://blog.quest.com/understanding-detection-in-itdr-through-tactics-techniques-and-procedures/
+### ITDR Example
++ https://blog.quest.com/understanding-detection-in-itdr-through-tactics-techniques-and-procedures/
 
-###NDR Example
-+https://www.extrahop.com/blog/extrahop-contributes-expertise-to-mitre-attack
+### NDR Example
++ https://www.extrahop.com/blog/extrahop-contributes-expertise-to-mitre-attack
