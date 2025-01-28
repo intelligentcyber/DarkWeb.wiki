@@ -28,6 +28,9 @@ Alternative Way to Get an SMS/SIM card (for Anonymous Telegram access)
 + https://medium.com/@cyberhansu/osint-virtual-machines-and-distributions-for-practice-65dbd19928fc
 + https://www.whonix.org/
 
+### Ransomware and Related News
++ https://www.ransomware.live/
+
 _______________________________________________________________________
 # Dark Web - Search engines
 ### Ahmia
