@@ -179,3 +179,53 @@ _______________________________________________________________________
 
 ### NDR Example
 + https://www.extrahop.com/blog/extrahop-contributes-expertise-to-mitre-attack
+
+
+_______________________________________________________________________
+# OSINT / FREE SEARCH FORENSICS TOOLS
+###  DNPedia - Recently Issued SSL/TLS Certificates
++ https://dnpedia.com/tlscerts/recent.php
+
+###  Shodan
++ https://www.shodan.io/
+
+###  ZoomEye
++ http://zoomeye.ai/
+
+###  BinaryEdge
++ https://binaryedge.io/
+
+###  CenSys
++ https://censys.com/
+
+###  SOCRadar Free Tools
++ https://socradar.io/labs
++ https://socradar.io/labs/soc-tools
++ https://socradar.io/labs/dark-web-report/
+
+###  MISP CIRCL
++ https://misppriv.circl.lu/
+
+###  AlienVault
++ https://otx.alienvault.com/
+
+###  LeakCheck
++ https://leakcheck.io/
+
+###  Have I Been Pwned?
++ https://haveibeenpwned.com/
+
+###  PhishTank
++ https://phishtank.org/
+
+###  OpenPhish
++ https://openphish.com/
+
+###  DNSTwist
++ https://dnstwist.it/
+
+###  Ensar Seker (top voice)
++ https://github.com/ensarseker1
+
+###  SANS 2024 OSINT Summit YouTube Playlist
++ https://www.youtube.com/watch?v=zgIteU4jEZs&list=PLs4eo9Tja8bi1RZyKT_HlN48QLIRW6HhG
