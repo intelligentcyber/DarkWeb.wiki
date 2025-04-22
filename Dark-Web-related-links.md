@@ -133,6 +133,8 @@ _______________________________________________________________________
 + http://sdolvtfhatvsysc6l34d65ymdwxcujausv7k5jk4cy5ttzhjoi6fzvyd.onion/
 
 
+### Massimo Giaimo | @FastFire | Cyber Security Team Leader @ Würth
++ http://github.com/fastfire/deepdarkCTI/tree/main
 _______________________________________________________________________
 # OTHER SOURCES MENTIONED IN MY PRESENTATIONS
 ### Verizon 2024 Data Breach Investigation Report
