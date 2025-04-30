@@ -234,3 +234,23 @@ _______________________________________________________________________
 
 ### Free Online Network Tools
 + https://centralops.net/co/
+
+
+_______________________________________________________________________
+# RANSOMWARE FOCUS
+
+### SOCRadar's Top Ransomware Voice - Ensar Seker
++ https://ensarseker1.medium.com/
+
+### Free Ransomware Simulator (similar to ChatGPT AI engine)
++ https://chatgpt.com/g/g-679a6253574c8191a998145044b9c651-ransomsim-ransomware-negotiation-trainer
+
+### Useful Ransomware Trackers
++ https://ransomwhe.re/
++ https://www.nomoreransom.org/en/index.html
++ https://www.ransomware.live/
++ https://ransomch.at/
++ https://github.com/ensarseker1/NoMoreRansom
++ https://github.com/ensarseker1/ransomware.live
++ https://github.com/ensarseker1/Ransomchats
++ https://github.com/ensarseker1/deepdarkCTI
