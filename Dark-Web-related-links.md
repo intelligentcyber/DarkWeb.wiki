@@ -75,9 +75,20 @@ _______________________________________________________________________
 + https://leakbase.io/
 
 
-### XSS Forums (Russian)
+### XSS Forums (Russian) [Dark Web]
++ http://xssforumv3isucukbxhdhwz67hoa5e2voakcfkuieq4ch257vsburuid.onion/
+
+
+### XSS Forums (Russian) [Deep Web]
 + https://xss.is
 
+
+### Exploit.in Forums (Russian) [Dark Web]
++ https://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion/
+
+
+### Exploit.in Forums (Russian) [Deep Web]
++ https://exploit.in/
 
 ### Omega Lock
 + http://omegalock5zxwbhswbisc42o2q2i54vdulyvtqqbudqousisjgc7j7yd.onion/
