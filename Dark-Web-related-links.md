@@ -75,6 +75,14 @@ _______________________________________________________________________
 + https://leakbase.io/
 
 
+### Russian Market (English language) [Dark Web]
++ http://rumarkstror5mvgzzodqizofkji3fna7lndfylmzeisj5tamqnwnr4ad.onion/
+
+
+### Russian Market (English language) [Surface Web]
++ http://russianmarket.io/
+
+
 ### XSS Forums (Russian) [Dark Web]
 + http://xssforumv3isucukbxhdhwz67hoa5e2voakcfkuieq4ch257vsburuid.onion/
 
