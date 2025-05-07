@@ -101,14 +101,32 @@ _______________________________________________________________________
 ### PGP Shop
 + http://pgpshopyoohxel4jen5trjfnenou7sodhabd37v2a46hmjhfdxwntjad.onion/pgp/
 
+### Exploit - Dark Web Market/Forum [Dark Web]
++ https://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion/
+
+
+### Exodus Market [Deep Web]
++ https://exodusmarket.io/
+
 
 ### Cash Cow Marketplace
 + http://hssza6r6fbui4x452ayv3dkeynvjlkzllezxf3aizxppmcfmz2mg7uad.onion/
 
 
+### Black Market Guns [Dark Web]
++ http://bmgunsyop5qa34nzrayd6shsovsukwbbscyo2hbu3ri7b2ghw6sjgrad.onion/
+
+
+### Peoples Drug Store
++ http://4p6i33oqj6wgvzgzczyqlueav3tz456rdu632xzyxbnhq4gpsriirtqd.onion/
+
+
 ### The Hidden Wiki
 + http://zqktlwiuavvvqqt4ybvgvi7tyo4hjl5xgfuvpdf6otjiycgwqbym2qad.onion/wiki/index.php/Main_Page
 + https://bit.ly/3E1u9Mg
+
+### Acc Market - credit cards
++ http://z7s2w5vruxbp2wzts3snxs24yggbtdcdj5kp2f6z5gimouyh3wiaf7id.onion/
 
 
 ### Secrets Box
