@@ -76,7 +76,7 @@ _______________________________________________________________________
 
 
 ### Russian Market (English language) [Dark Web]
-+ http://rumarkstror5mvgzzodqizofkji3fna7lndfylmzeisj5tamqnwnr4ad.onion/
++ https://rumarkstror5mvgzzodqizofkji3fna7lndfylmzeisj5tamqnwnr4ad.onion/
 
 
 ### Russian Market (English language) [Surface Web]
