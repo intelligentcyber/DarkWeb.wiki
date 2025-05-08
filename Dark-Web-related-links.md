@@ -78,25 +78,27 @@ _______________________________________________________________________
 ### Russian Market (English language) [Dark Web]
 + http://rumarkstror5mvgzzodqizofkji3fna7lndfylmzeisj5tamqnwnr4ad.onion
 
-
 ### Russian Market (English language) [Surface Web]
 + http://russianmarket.io/
++ https://rm1.to/
++ https://rm1.vc/
++ https://russianmarket.io/ (redirect to tor)
++ https://russianmarket.vc/
 
 
 ### XSS Forums (Russian) [Dark Web]
 + http://xssforumv3isucukbxhdhwz67hoa5e2voakcfkuieq4ch257vsburuid.onion
 
-
 ### XSS Forums (Russian) [Deep Web]
 + https://xss.is
 
 
-### Exploit.in Forums (Russian) [Dark Web]
+### Exploit.in Dark Web Market/Forum (Russian) [Dark Web]
 + https://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion
 
-
-### Exploit.in Forums (Russian) [Deep Web]
+### Exploit.in Dark Web Market/Forum (Russian) [Deep Web]
 + https://exploit.in/
+
 
 ### BHF Forums (Russian) [Deep Web]
 + https://bhf.pro/
@@ -112,9 +114,6 @@ _______________________________________________________________________
 
 ### PGP Shop
 + http://pgpshopyoohxel4jen5trjfnenou7sodhabd37v2a46hmjhfdxwntjad.onion/pgp/
-
-### Exploit - Dark Web Market/Forum [Dark Web]
-+ https://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion
 
 
 ### Exodus Market [Deep Web]
