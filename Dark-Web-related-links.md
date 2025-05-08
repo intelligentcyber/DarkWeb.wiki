@@ -98,6 +98,10 @@ _______________________________________________________________________
 ### Exploit.in Forums (Russian) [Deep Web]
 + https://exploit.in/
 
+### BHF Forums (Russian) [Deep Web]
++ https://bhf.pro/
+
+
 ### Omega Lock
 + http://omegalock5zxwbhswbisc42o2q2i54vdulyvtqqbudqousisjgc7j7yd.onion
 
