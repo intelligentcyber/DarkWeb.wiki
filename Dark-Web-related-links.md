@@ -54,7 +54,7 @@ _______________________________________________________________________
 + http://breached26tezcofqla4adzyn22notfqwcac7gpbrleg4usehljwkgqd.onion
 
 
-### Cl0p Leaks
+### Cl0p Leaks [Ransomware Threat Actor Group]
 + http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf4ad.onion
 
 
