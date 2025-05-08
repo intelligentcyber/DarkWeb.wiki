@@ -39,32 +39,32 @@ _______________________________________________________________________
 
 
 ### Dark Hunt Search Engine
-+ http://darkhuntxyxutk3cda4eogyvbcdcmsijv4i2dwtkfoeb6ggwzz7ke3qd.onion/
++ http://darkhuntxyxutk3cda4eogyvbcdcmsijv4i2dwtkfoeb6ggwzz7ke3qd.onion
 + https://bit.ly/3Wlj6DV
 
 
 ### Torch Search Engine
-+ http://xmh57jrknzkhv6y3ls3ubitzfqnkrwxhopf5aygthi7d6rplyvk3noyd.onion/
++ http://xmh57jrknzkhv6y3ls3ubitzfqnkrwxhopf5aygthi7d6rplyvk3noyd.onion
 
 
 _______________________________________________________________________
 # Dark Web - Others
 ### Breach Forums
 + https://breachforums.st/
-+ http://breached26tezcofqla4adzyn22notfqwcac7gpbrleg4usehljwkgqd.onion/
++ http://breached26tezcofqla4adzyn22notfqwcac7gpbrleg4usehljwkgqd.onion
 
 
 ### Cl0p Leaks
-+ http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf4ad.onion/
++ http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf4ad.onion
 
 
 ### R Hysida
-+ http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/
-+ http://rhysidafc6lm7qa2mkiukbezh7zuth3i4wof4mh2audkymscjm6yegad.onion/
++ http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion
++ http://rhysidafc6lm7qa2mkiukbezh7zuth3i4wof4mh2audkymscjm6yegad.onion
 
 
 ### Akira
-+ http://akiral2iz6a7qgd3ayp3l6yub7xx2uep76idk3u2kollpj5z3z636bad.onion/
++ http://akiral2iz6a7qgd3ayp3l6yub7xx2uep76idk3u2kollpj5z3z636bad.onion
 
 
 ### Altenens
@@ -76,7 +76,7 @@ _______________________________________________________________________
 
 
 ### Russian Market (English language) [Dark Web]
-+ https://rumarkstror5mvgzzodqizofkji3fna7lndfylmzeisj5tamqnwnr4ad.onion/
++ http://rumarkstror5mvgzzodqizofkji3fna7lndfylmzeisj5tamqnwnr4ad.onion
 
 
 ### Russian Market (English language) [Surface Web]
@@ -84,7 +84,7 @@ _______________________________________________________________________
 
 
 ### XSS Forums (Russian) [Dark Web]
-+ http://xssforumv3isucukbxhdhwz67hoa5e2voakcfkuieq4ch257vsburuid.onion/
++ http://xssforumv3isucukbxhdhwz67hoa5e2voakcfkuieq4ch257vsburuid.onion
 
 
 ### XSS Forums (Russian) [Deep Web]
@@ -92,25 +92,25 @@ _______________________________________________________________________
 
 
 ### Exploit.in Forums (Russian) [Dark Web]
-+ https://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion/
++ https://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion
 
 
 ### Exploit.in Forums (Russian) [Deep Web]
 + https://exploit.in/
 
 ### Omega Lock
-+ http://omegalock5zxwbhswbisc42o2q2i54vdulyvtqqbudqousisjgc7j7yd.onion/
++ http://omegalock5zxwbhswbisc42o2q2i54vdulyvtqqbudqousisjgc7j7yd.onion
 
 
 ### Rent a Hacker
-+ http://hackerfuiogkjafl7ome7etnizvduzvlviyo7tupnjo5uvr2by25m3yd.onion/
++ http://hackerfuiogkjafl7ome7etnizvduzvlviyo7tupnjo5uvr2by25m3yd.onion
 
 
 ### PGP Shop
 + http://pgpshopyoohxel4jen5trjfnenou7sodhabd37v2a46hmjhfdxwntjad.onion/pgp/
 
 ### Exploit - Dark Web Market/Forum [Dark Web]
-+ https://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion/
++ https://exploitivzcm5dawzhe6c32bbylyggbjvh5dyvsvb5lkuz5ptmunkmqd.onion
 
 
 ### Exodus Market [Deep Web]
@@ -118,15 +118,15 @@ _______________________________________________________________________
 
 
 ### Cash Cow Marketplace
-+ http://hssza6r6fbui4x452ayv3dkeynvjlkzllezxf3aizxppmcfmz2mg7uad.onion/
++ http://hssza6r6fbui4x452ayv3dkeynvjlkzllezxf3aizxppmcfmz2mg7uad.onion
 
 
 ### Black Market Guns [Dark Web]
-+ http://bmgunsyop5qa34nzrayd6shsovsukwbbscyo2hbu3ri7b2ghw6sjgrad.onion/
++ http://bmgunsyop5qa34nzrayd6shsovsukwbbscyo2hbu3ri7b2ghw6sjgrad.onion
 
 
 ### Peoples Drug Store
-+ http://4p6i33oqj6wgvzgzczyqlueav3tz456rdu632xzyxbnhq4gpsriirtqd.onion/
++ http://4p6i33oqj6wgvzgzczyqlueav3tz456rdu632xzyxbnhq4gpsriirtqd.onion
 
 
 ### The Hidden Wiki
@@ -134,15 +134,15 @@ _______________________________________________________________________
 + https://bit.ly/3E1u9Mg
 
 ### Acc Market - credit cards
-+ http://z7s2w5vruxbp2wzts3snxs24yggbtdcdj5kp2f6z5gimouyh3wiaf7id.onion/
++ http://z7s2w5vruxbp2wzts3snxs24yggbtdcdj5kp2f6z5gimouyh3wiaf7id.onion
 
 
 ### Secrets Box
-+ http://5odv4qjwkhpv3obbtqlgjsk3xfcr6llfvu6dfn6u4e5umhjd3flikgid.onion/
++ http://5odv4qjwkhpv3obbtqlgjsk3xfcr6llfvu6dfn6u4e5umhjd3flikgid.onion
 
 
 ### Email database - LinkedIn passwords
-+ http://5odv4qjwkhpv3obbtqlgjsk3xfcr6llfvu6dfn6u4e5umhjd3flikgid.onion/
++ http://5odv4qjwkhpv3obbtqlgjsk3xfcr6llfvu6dfn6u4e5umhjd3flikgid.onion
 
 
 ### Links Index 1 - CL0P, Haystack, etc...
