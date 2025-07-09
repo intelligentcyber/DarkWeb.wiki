@@ -59,10 +59,7 @@ _______________________________________________________________________
 
 
 ### SafePay [Ransomware Threat Actor Group]
-+ http://safepayinkzjgj6qjvkerk2mq7pri5hys5tzis1khei47k1txizd.onion/
-+ http://nj5qix45sxnl4h4og6hcgwengg2oqloj3c2rhc6dpwiofx3jbivcs6qd.onion
-+ http://iieavvi4wtiuijas3zw4w54a5n2srnccm2fcb3jcrvbb7ap5tfphw6ad.onion
-+ http://qkzxzeabulbbaevqkoy2ew4nukakbi4etnnkcyo3avhwu7ih7cql4gyd.onion
++ http://j3dp6okmaklajrsk6zljl5sfa2vpui7j2w6cwmhmmqhab6frdfbphhid.onion
 
 ### R Hysida
 + http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion
