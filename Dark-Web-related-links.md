@@ -8,7 +8,15 @@ I do not recommend visiting these sites unless you have taken the necessary secu
 
 Now, let's dive in.
 
+_______________________________________________________________________
+# TRAINING LINKS
+##  Harun Seker's Start.ME pages
 
+###  SOCRadar Labs - Free Tools
++ https://start.me/p/0NKyAl/socradar-labs-free-tools
+
+###  Mastering Threat Intelligence Platforms
++ https://start.me/p/0NKyAl/socradar-labs-free-tools
 _______________________________________________________________________
 # SURFACE WEB LINKS
 ###  Telegram channel search
