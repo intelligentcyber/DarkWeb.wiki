@@ -16,7 +16,7 @@ _______________________________________________________________________
 + https://start.me/p/0NKyAl/socradar-labs-free-tools
 
 ###  Mastering Threat Intelligence Platforms
-+ https://start.me/p/0NKyAl/socradar-labs-free-tools
++ https://start.me/p/gGj8gn/mastering-threat-intelligence-platforms
 _______________________________________________________________________
 # SURFACE WEB LINKS
 ###  Telegram channel search
