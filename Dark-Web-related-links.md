@@ -130,6 +130,9 @@ _______________________________________________________________________
 
 ### Exodus Market [Deep Web]
 + https://exodusmarket.io/
++ https://exodusmirrors.com
++ https://forum.exodusmarket.io
++ https://t.me/exodusmarketchannel [Telegram channel]
 
 
 ### Cash Cow Marketplace
