@@ -309,3 +309,10 @@ _______________________________________________________________________
 + https://github.com/ensarseker1/ransomware.live
 + https://github.com/ensarseker1/Ransomchats
 + https://github.com/ensarseker1/deepdarkCTI
+
+
+_______________________________________________________________________
+# AI, ChatGPT, LLM's
+
+### AI Engine - Raccoon OSINT Hunter
++ https://chatgpt.com/g/g-67f58d05b96c8191a8c4c3ffde03df2b-raccoon-osint-hunter
