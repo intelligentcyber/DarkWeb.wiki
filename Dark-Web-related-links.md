@@ -58,6 +58,16 @@ _______________________________________________________________________
 _______________________________________________________________________
 # Dark Web - Others
 ### Breach Forums
+updated on 2025.10.24
+Hey, just wanted to give you a heads-up that BreachForums is back up. The new domain is [breached.sh](https://breached.sh/) - it's being run by the old mod "koko" from 2023-2024. 
+They've got the official databases restored but all the old threads aren't there, so it's a fresh start.
+Figured this would be relevant for you.
+Here's their announcement thread:
+https://breached.sh/Thread-IMPORTANT-READ-BreachForums-Reinstated
+And the onion site:
+http://ujdswnhjybusy2i4vcsfpkezrtg27glkxu3t5b4ttszhxyqaz3gpkbyd.onion/
+
+Older BreachForums Data (for archive purposes)
 + https://breachforums.is/Thread-Full-Linkedin-Data-2023-35M
 + https://breachforums.is/
 + https://breachforums.st/
