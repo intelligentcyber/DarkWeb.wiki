@@ -140,6 +140,12 @@ Older BreachForums Data (for archive purposes)
 + http://pgpshopyoohxel4jen5trjfnenou7sodhabd37v2a46hmjhfdxwntjad.onion/pgp/
 
 
+### Exodus Market [Dark Web]
++ http://exodusyzzpcnxxvpqoyyv3g4yvcy2zbfj4u7jxb56mlcfguqvehyjeqd.onion
+
+### Exodus Market [Telegram Channel]
++ https://t.me/exodusmarketchannel
+
 ### Exodus Market [Deep Web]
 + https://exodusmarket.io/
 + https://exodusmirrors.com
