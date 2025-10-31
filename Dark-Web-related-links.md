@@ -9,6 +9,10 @@ I do not recommend visiting these sites unless you have taken the necessary secu
 Now, let's dive in.
 
 _______________________________________________________________________
+# Short link to reach this page
++ https://bit.ly/eadark
+
+_______________________________________________________________________
 # TRAINING LINKS
 ##  Harun Seker's Start.ME pages
 
