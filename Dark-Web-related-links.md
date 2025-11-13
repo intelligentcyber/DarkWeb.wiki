@@ -82,7 +82,7 @@ Older BreachForums Data (for archive purposes)
 + https://breachforums.st/
 + http://breached26tezcofqla4adzyn22notfqwcac7gpbrleg4usehljwkgqd.onion
 
-### Shiny Pog Leaks [Ransomware Threat Actor Group]
+### Shiny Pog Leaks [Alledgedly, belongs to ShinyHunters Ransomware Threat Actor Group]
 + http://shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion
 
 
