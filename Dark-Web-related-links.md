@@ -13,11 +13,6 @@ _______________________________________________________________________
 + https://bit.ly/eadark
 
 _______________________________________________________________________
-# New link
-+ ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2j7esad.onion
-
-
-_______________________________________________________________________
 # TRAINING LINKS
 ##  Harun Seker's Start.ME pages
 
@@ -81,6 +76,11 @@ Older BreachForums Data (for archive purposes)
 + https://breachforums.is/
 + https://breachforums.st/
 + http://breached26tezcofqla4adzyn22notfqwcac7gpbrleg4usehljwkgqd.onion
+
+
+### Everest Group Ransomware Threat Actor Data Leak Site
++ ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2j7esad.onion
+
 
 ### Shiny Pog Leaks [Alledgedly, belongs to ShinyHunters Ransomware Threat Actor Group]
 + http://shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion
