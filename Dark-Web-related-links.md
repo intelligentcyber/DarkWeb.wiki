@@ -44,6 +44,9 @@ Alternative Way to Get an SMS/SIM card (for Anonymous Telegram access)
 ### Ransomware and Related News
 + https://www.ransomware.live/
 
+### Listing of Ransomware groups' Active Data Leak Sites (DLS)
++ http://ransomwr3tsydeii4q43vazm7wofla5ujdajquitomtd47cxjtfgwyyd.onion/
+
 _______________________________________________________________________
 # Dark Web - Search engines
 ### Ahmia
