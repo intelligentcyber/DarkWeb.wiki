@@ -64,6 +64,9 @@ _______________________________________________________________________
 ### Torch Search Engine
 + http://xmh57jrknzkhv6y3ls3ubitzfqnkrwxhopf5aygthi7d6rplyvk3noyd.onion
 
+# Dark Web - Daily News
+### Daily Dark Web
++ https://dailydarkweb.net/
 
 _______________________________________________________________________
 # Dark Web - Others
