@@ -66,9 +66,9 @@ _______________________________________________________________________
 # Dark Web - Others
 
 ### APT IRAN
-https://ukboi6yqead5s2uhwdchlw24xsf423ctl66rih5x7lp4upzgz66gfwid.onion
-http://ukboi6yqead5s2uhwdchlw24xsf423ctl66rih5x7lp4upzgz66gfwid.onion
-https://tgstat.com/channel/@AdvancedPersistentThreatIran
++ https://ukboi6yqead5s2uhwdchlw24xsf423ctl66rih5x7lp4upzgz66gfwid.onion
++ http://ukboi6yqead5s2uhwdchlw24xsf423ctl66rih5x7lp4upzgz66gfwid.onion
++ https://tgstat.com/channel/@AdvancedPersistentThreatIran
 
 ### Breach Forums
 updated on 2025.10.24
