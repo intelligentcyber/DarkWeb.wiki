@@ -64,6 +64,12 @@ _______________________________________________________________________
 
 _______________________________________________________________________
 # Dark Web - Others
+
+### APT IRAN
+https://ukboi6yqead5s2uhwdchlw24xsf423ctl66rih5x7lp4upzgz66gfwid.onion
+http://ukboi6yqead5s2uhwdchlw24xsf423ctl66rih5x7lp4upzgz66gfwid.onion
+https://tgstat.com/channel/@AdvancedPersistentThreatIran
+
 ### Breach Forums
 updated on 2025.10.24
 Hey, just wanted to give you a heads-up that BreachForums is back up. The new domain is [breached.sh](https://breached.sh/) - it's being run by the old mod "koko" from 2023-2024. 
