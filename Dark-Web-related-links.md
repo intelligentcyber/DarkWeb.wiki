@@ -23,6 +23,9 @@ _______________________________________________________________________
 + https://start.me/p/gGj8gn/mastering-threat-intelligence-platforms
 _______________________________________________________________________
 # SURFACE WEB LINKS
+### Telegram Channel Search (added on 2026.04.09)
++ https://cse.google.com/cse?&cx=006368593537057042503:efxu7xprihg#gsc.tab=0
+
 ###  Telegram channel search
 + https://tgstat.com/
 
