@@ -139,6 +139,7 @@ Older BreachForums Data (for archive purposes)
 ### XSS Forums (Russian) [Dark Web]
 + https://xssforum7mmh3n56inuf2h73hvhnzobi7h2ytb3gvklrfqm7ut3xdnyd.onion/
 + http://xssforumv3isucukbxhdhwz67hoa5e2voakcfkuieq4ch257vsburuid.onion
++ https://xss.ac
 
 ### XSS Forums (Russian) [Deep Web] - Down as of 2025.07
 + https://xss.is
