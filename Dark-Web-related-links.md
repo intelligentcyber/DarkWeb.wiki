@@ -77,6 +77,9 @@ _______________________________________________________________________
 + https://tgstat.com/channel/@AdvancedPersistentThreatIran
 
 ### Breach Forums
+updated on 2026.05.08
++ http://breachqr3dqbysbq5khaadg5ynnpxn2wrmw5y3rnzesun55l6lkq73yd.onion
+
 updated on 2025.10.24
 Hey, just wanted to give you a heads-up that BreachForums is back up. The new domain is [breached.sh](https://breached.sh/) - it's being run by the old mod "koko" from 2023-2024. 
 They've got the official databases restored but all the old threads aren't there, so it's a fresh start.
