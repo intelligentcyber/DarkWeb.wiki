@@ -99,7 +99,33 @@ Older BreachForums Data (for archive purposes)
 
 ### Shiny Pog Leaks [Alledgedly, belongs to ShinyHunters Ransomware Threat Actor Group]
 + http://shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion
++ http://shnyhntww34phqoa6dcgnvps2yu7dlwzmy5lkvejwjdo6z7bmgshzayd.onion/
 
+### Payload TA
++ http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion 
+
+### Hunters Ransomware TA
++ http://hunters55wwmd25ycahnbn5xh45hvtwbmby6ly4p6qee5pughbyrajqd.onion
++ http://hunters33dootzzwybhxyh6xnmumopeoza6u4hkontdqu7awnhmix7ad.onion
++ http://huntersinternational.su
++ https://hunters33mmcwww7ek7q5ndahul6nmzmrsumfs6aenicbqon6mxfiqyd.onion/login
++ http://hunters55atbdusuladzv7vzv6a423bkh6ksl2uftwrxyuarbzlfh7yd.onion
+
+### El Dorado Ransomware TA
++ http://panelqbinglxczi2gqkwderfvgq6bcv5cbjwxrksjtvr5xv7ozh5wqad.onion/Url=4094dd92-0f91-4699-8328-fdb7070a8230
++ http://panela3eefdzfzxzxcshfnbustdprtlhlbe3x2fqomdz7t33iqtzvjyd.onion
++ http://26ubgm3vvrjawkdyfhvl2d2nhq77nu3zsagbih4yy2zgau5uv5ivfgyd.onion
++ http://4ozbomcjurd64vgeblkoqeqirvawi3dddswriw6qespscmequmqlshyd.onion
++ http://zdkexsh2e7yihw5uhg5hpsgq3dois2m5je7lzfagij2y6iw5ptl35gyd.onion
++ http://dataleakypypu7uwblm5kttv726l3iripago6p336xjnbstkjwrlnlid.onion
++ http://panelqbinglxczi2gqkwderfvgq6bcv5cbjwxrksjtvr5xv7ozh5wqad.onion
+
+
+
+
+
+### New Page
++ https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion
 
 ### Cl0p Leaks [Ransomware Threat Actor Group]
 + http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf4ad.onion
@@ -143,6 +169,12 @@ Older BreachForums Data (for archive purposes)
 
 ### XSS Forums (Russian) [Deep Web] - Down as of 2025.07
 + https://xss.is
+
+### XSSF Forum (Russian) [Dark Web]
++ https://xssfnet2env65wnrlixkn4io3gzukirz7w767gdilk64iq6dg33jwsad.onion
++ https://xssforumbv6bi56zxrpjrfgzcxs6uxds2sfdi2rquleyvr7bc6zdg2ad.onion
++ https://xssfruevd2bkus2pjlj53ghtdje3ehxhw7szlrguexiwj6bywglt46yd.onion
+
 
 
 ### Exploit.in Dark Web Market/Forum (Russian) [Dark Web]
