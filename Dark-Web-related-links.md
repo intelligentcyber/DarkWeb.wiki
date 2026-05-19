@@ -96,18 +96,19 @@ Older BreachForums Data (for archive purposes)
 + http://breached26tezcofqla4adzyn22notfqwcac7gpbrleg4usehljwkgqd.onion
 
 
-### Everest Group Ransomware Threat Actor Data Leak Site
+### Everest Group Ransomware Threat Actor Data Leak Site / DLS
 + ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2j7esad.onion
 
 
-### Shiny Pog Leaks [Alledgedly, belongs to ShinyHunters Ransomware Threat Actor Group]
+### Shiny Pog Leaks [Alledgedly, belongs to ShinyHunters Ransomware Threat Actor Group] / DLS
 + http://shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion
-+ http://shnyhntww34phqoa6dcgnvps2yu7dlwzmy5lkvejwjdo6z7bmgshzayd.onion/
++ http://shnyhntww34phqoa6dcgnvps2yu7dlwzmy5lkvejwjdo6z7bmgshzayd.onion
++ http://shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion
 
-### Payload TA
+### Payload TA DLS
 + http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion 
 
-### Hunters Ransomware TA
+### Hunters Ransomware TA DLS
 + http://hunters55wwmd25ycahnbn5xh45hvtwbmby6ly4p6qee5pughbyrajqd.onion
 + http://hunters33dootzzwybhxyh6xnmumopeoza6u4hkontdqu7awnhmix7ad.onion
 + http://huntersinternational.su
