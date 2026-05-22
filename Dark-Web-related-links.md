@@ -97,13 +97,12 @@ Older BreachForums Data (for archive purposes)
 
 
 ### Everest Group Ransomware Threat Actor Data Leak Site / DLS
-+ ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2j7esad.onion
++ http://ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2j7esad.onion
 
 
 ### Shiny Pog Leaks [Alledgedly, belongs to ShinyHunters Ransomware Threat Actor Group] / DLS
 + http://shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion
 + http://shnyhntww34phqoa6dcgnvps2yu7dlwzmy5lkvejwjdo6z7bmgshzayd.onion
-+ http://shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion
 
 ### Payload TA DLS
 + http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion 
