@@ -185,8 +185,8 @@ http://nmmzaxo5x64zmhkqcowocfzvigss7pjrs27a6u4bxsd7qcsw2tuoyuqd.onion
 + https://leakbase.io/
 
 
-### Lynx (Ransomware TA related to FortiBleed)
-+ http://lynxad2seqpyu52r5v7l4idasv235aa4s4bj65b3v7t5y6u5daqd.onion/
+### Lynx (Ransomware TA related to FortiBleed campaign)
++ http://lynxad2seqpyu52lr5v7il4idasv23535a46s4bj65b3v7t5y6u5daqd.onion/login
 
 ### Russian Market (English language) [Dark Web]
 + http://rumarkstror5mvgzzodqizofkji3fna7lndfylmzeisj5tamqnwnr4ad.onion
