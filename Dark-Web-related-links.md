@@ -95,6 +95,9 @@ Older BreachForums Data (for archive purposes)
 + https://breachforums.st/
 + http://breached26tezcofqla4adzyn22notfqwcac7gpbrleg4usehljwkgqd.onion
 
+### Dark Forums
++ https://darkforums.ru/
++ http://darkfoxaqhfpxkrbt7vxns2z2u2k72sgmqbzeorupaiottw3ecm2wgyd.onion
 
 ### Everest Group Ransomware Threat Actor Data Leak Site / DLS
 + http://ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2j7esad.onion
