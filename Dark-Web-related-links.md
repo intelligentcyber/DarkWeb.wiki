@@ -420,6 +420,8 @@ _______________________________________________________________________
 ### Free Online Network Tools
 + https://centralops.net/co/
 
+### Analyse suspicious logs, events and raw telemetry to surface attack chains (by SOC Prime)
++ https://logtotal.com/
 
 _______________________________________________________________________
 # RANSOMWARE FOCUS
