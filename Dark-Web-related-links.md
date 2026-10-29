@@ -423,6 +423,9 @@ _______________________________________________________________________
 ### Analyse suspicious logs, events and raw telemetry to surface attack chains (by SOC Prime)
 + https://logtotal.com/
 
+### Web forensics and website-monitoring tool developed by CIRCL that captures web pages and maps out an interactive domain call tree showing how domains, redirects, third-party scripts, and resources connect during a page load.
++ https://lookyloo.circl.lu/capture
+
 _______________________________________________________________________
 # RANSOMWARE FOCUS
 
